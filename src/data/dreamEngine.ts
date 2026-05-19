@@ -528,7 +528,7 @@ export function combineDreamAndTarot(
   const kw = reversed ? card.keywords.reversed[0] : card.keywords.upright[0]
 
   let bridgeInterp = '「梦境 × 塔罗：深层指引」\n\n'
-  bridgeInterp += `你抽到了${card.nameCN}${reversed ? '（逆位）' : '（正位）}。\n\n`
+  bridgeInterp += `你抽到了${card.nameCN}${reversed ? '（逆位）' : '（正位）'。nn`
 
   // 深度桥接：梦境意象 + 塔罗牌在同一个心理维度共振
   if (mainSymbol) {
